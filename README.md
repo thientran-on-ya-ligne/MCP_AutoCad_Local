@@ -9,6 +9,7 @@ Chạy local MCP server trước khi hiệu chỉnh và đẩy agent lên server
 
 ## Json
 Truy cập config trong setting -> desktop app -> extension -> edit config của claude và add code json:
+
 {
   "mcpServers": {
     "thientran_is_creating_pencil": {
