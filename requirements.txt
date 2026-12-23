@@ -1,0 +1,9 @@
+# Core
+numpy==2.5.0
+pandas==3.0.3
+scipy==1.18.0
+# Machine learning / searching 
+optuna==5.1.0
+
+# Utilities
+xlwings==0.37.16
