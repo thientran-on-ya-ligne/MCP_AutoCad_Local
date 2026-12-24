@@ -21,7 +21,7 @@ Truy cập config trong setting -> desktop app -> extension -> edit config của
         "thientran_is_calculating_lanh_to": {
           "command": "py.exe path",
           "args": [
-            "D:\\AI_MCP_CDC\\Server_2_calcul.py"
+            "file_path"
           ]
         },
         "thientran_is_drawing_lanh_to": {
